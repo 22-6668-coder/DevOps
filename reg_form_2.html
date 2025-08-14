@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Event Registration Form</title>
+    </head>
+    <body>
+        <h2>Event Registration Form</h2>
+        <form>
+            <label>Full Name:</label><br>
+            <input type="text" name="name" required><br><br>
+
+            <label>Age:</label><br>
+            <input type="number" name="age" required><br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob" required><br><br>
+
+            <label>Mobile Number:</label><br>
+            <input type="text" name="mobile" pattern="[0-9]{10}" required><br><br>
+
+            <label>Gmail ID:</label><br>
+            <input type="email" name="email" pattern=".+@gmail\.com" required><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+    </body>
+</html>
